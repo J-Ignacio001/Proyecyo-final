@@ -12,13 +12,13 @@ def mostrarreg():
     etit.config(fg="salmon4",bg="LightYellow2",font=("Arial",12,"bold"))
     etit.pack()
 
-    eing=tk.Label(regis,"Ingrese su nombre")
+    eing=tk.Label(regis,text="Ingrese su nombre")
     eing.pack()
 
     innombre=tk.Entry(regis)
     innombre.pack()
 
-    etdin=tk.Label(regis,"Dinero a depositar")
+    etdin=tk.Label(regis,text="Dinero a depositar")
     etdin.pack()
 
     indinero=tk.Entry(regis)
