@@ -11,7 +11,7 @@ etiquetatit.pack()
 
 espacio=tk.Frame(menu)
 espacio.configure(width=700,height=20,bg="ghost white")
-espacio.back() 
+espacio.pack() 
 
 marco=tk.Frame(menu)
 marco.configure(width=400,height=300,bg="red3",bd=5)
