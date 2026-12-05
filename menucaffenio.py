@@ -2,7 +2,7 @@ import tkinter as tk
 
 menu=tk.Tk()
 menu.title("SISTEMA CAFFENIO")
-menu.geometry("550x300")
+menu.geometry("550x500")
 menu.configure(bg="ghost white")
 
 etiquetatit=tk.Label(menu,text="Menú CAFFENIO")
