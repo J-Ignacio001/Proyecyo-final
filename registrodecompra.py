@@ -51,6 +51,7 @@ def mostrarreg():
     incomen=tk.Entry(regis)
     incomen.pack()
 
+
     btpagar=tk.Button(regis,text="Pagar")
     btpagar.config(fg="white",bg="lime green",font=("Arial",12))
     btpagar.pack()

@@ -1,4 +1,5 @@
 import tkinter as tk
+import registrodecompra as regcom
 
 menu=tk.Tk()
 menu.title("SISTEMA CAFFENIO")
@@ -28,6 +29,7 @@ marco.pack()
 fondo.pack()
 etlatte.pack()
 btlatte.pack()
+btlatte.config(command=regcom.mostrarreg)
 
 espacio1=tk.Frame(menu)
 espacio1.configure(width=700,height=20,bg="ghost white")
@@ -48,5 +50,6 @@ marco1.pack()
 fondo1.pack()
 etcapu.pack()
 btcapu.pack()
+btcapu.config(command=regcom.mostrarreg)
 
 menu.mainloop()
