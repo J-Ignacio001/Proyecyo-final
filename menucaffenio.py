@@ -5,6 +5,10 @@ menu.title("SISTEMA CAFFENIO")
 menu.geometry("550x300")
 menu.configure(bg="ghost white")
 
+etiquetatit=tk.Label(menu,text="Menú CAFFENIO")
+etiquetatit.config(fg="salmon4",bg="LightYellow2",font=("Arial",12,"bold"))
+etiquetatit.pack()
+
 marco=tk.Frame(menu)
 marco.configure(width=400,height=300,bg="red3",bd=5)
 
