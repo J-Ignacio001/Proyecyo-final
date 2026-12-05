@@ -33,7 +33,7 @@ btlatte.config(command=regcom.mostrarreg)
 
 espacio1=tk.Frame(menu)
 espacio1.configure(width=700,height=20,bg="ghost white")
-espacio1.back() 
+espacio1.pack() 
 
 marco1=tk.Frame(menu)
 marco1.configure(width=400,height=300,bg="red3",bd=5) 
