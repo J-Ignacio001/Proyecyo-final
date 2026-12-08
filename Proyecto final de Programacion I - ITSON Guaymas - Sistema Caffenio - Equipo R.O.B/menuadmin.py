@@ -6,7 +6,7 @@ import editarexistencias
 def abrir_menu_admin(parent,nombre_trabajador):
     win=tk.Toplevel(parent)
     win.title("Menú Administrador - CAFFENIO")
-    win.geometry("440x360")
+    win.geometry("700x360")
     win.configure(bg="ghost white")
 
     tk.Label(win,text=f"Bienvenido, {nombre_trabajador}",fg="salmon4",bg="LightYellow2",font=("Arial",14,"bold"),padx=12,pady=6).pack(pady=(20,15))
