@@ -1,0 +1,103 @@
+{
+    "expresso": {
+        "tipo": "cafe",
+        "precios": {
+            "Chico": 35,
+            "Mediano": 40,
+            "Grande": 50
+        },
+        "existencias": {
+            "Chico": 5,
+            "Mediano": 6,
+            "Grande": 34
+        }
+    },
+    "latte": {
+        "tipo": "cafe",
+        "precios": {
+            "Chico": 55,
+            "Mediano": 60,
+            "Grande": 70
+        },
+        "existencias": {
+            "Chico": 2,
+            "Mediano": 33,
+            "Grande": 17
+        }
+    },
+    "capuchino": {
+        "tipo": "cafe",
+        "precios": {
+            "Chico": 45,
+            "Mediano": 50,
+            "Grande": 60
+        },
+        "existencias": {
+            "Chico": 12,
+            "Mediano": 23,
+            "Grande": 23
+        }
+    },
+    "cafe oscuro": {
+        "tipo": "cafe",
+        "precios": {
+            "Chico": 20.0,
+            "Mediano": 22.0,
+            "Grande": 23.0
+        },
+        "existencias": {
+            "Chico": 6,
+            "Mediano": 12,
+            "Grande": 5
+        }
+    },
+    "pan oreja": {
+        "tipo": "otro",
+        "precio": 34.0,
+        "existencias": 10
+    },
+    "pan de muerto": {
+        "tipo": "otro",
+        "precio": 40.0,
+        "existencias": 3
+    },
+    "cafe con leche": {
+        "tipo": "cafe",
+        "precios": {
+            "Chico": 12.0,
+            "Mediano": 20.0,
+            "Grande": 25.0
+        },
+        "existencias": {
+            "Chico": 2,
+            "Mediano": 5,
+            "Grande": 4
+        }
+    },
+    "kopi lowak": {
+        "tipo": "cafe",
+        "precios": {
+            "Chico": 45.0,
+            "Mediano": 60.0,
+            "Grande": 78.0
+        },
+        "existencias": {
+            "Chico": 7,
+            "Mediano": 8,
+            "Grande": 9
+        }
+    },
+    "cafe amargo": {
+        "tipo": "cafe",
+        "precios": {
+            "Chico": 15.0,
+            "Mediano": 24.0,
+            "Grande": 30.0
+        },
+        "existencias": {
+            "Chico": 1,
+            "Mediano": 8,
+            "Grande": 3
+        }
+    }
+}

@@ -1,0 +1,140 @@
+[
+    {
+        "fecha": "2026-12-07 19:22:26",
+        "cliente": "Ivan",
+        "productos": [
+            {
+                "id": 1,
+                "cafe": "expresso",
+                "tipo": "cafe",
+                "tamanio": "Chico",
+                "precio_unitario": 35,
+                "cantidad": 3,
+                "subtotal": 105
+            }
+        ],
+        "subtotal": 105,
+        "cupon": "Ninguno",
+        "descuento": 0.0,
+        "iva": 16.8,
+        "total": 121.8,
+        "depositado": 121.8,
+        "cambio": 0.0,
+        "calificacion": 3,
+        "comentario": ""
+    },
+    {
+        "fecha": "2026-12-07 19:33:09",
+        "cliente": "Jorge",
+        "productos": [
+            {
+                "id": 1,
+                "cafe": "latte",
+                "tipo": "cafe",
+                "tamanio": "Grande",
+                "precio_unitario": 70,
+                "cantidad": 4,
+                "subtotal": 280
+            }
+        ],
+        "subtotal": 280,
+        "cupon": "CAFFE25",
+        "descuento": 70.0,
+        "iva": 33.6,
+        "total": 243.6,
+        "depositado": 325.0,
+        "cambio": 81.4,
+        "calificacion": 5,
+        "comentario": "Muy bunea interfaz"
+    },
+    {
+        "fecha": "2026-12-08 08:21:03",
+        "cliente": "Abel",
+        "productos": [
+            {
+                "id": 1,
+                "cafe": "pan de muerto",
+                "tipo": "otro",
+                "tamanio": "Único",
+                "precio_unitario": 40.0,
+                "cantidad": 3,
+                "subtotal": 120.0
+            },
+            {
+                "id": 2,
+                "cafe": "kopi lowak",
+                "tipo": "cafe",
+                "tamanio": "Mediano",
+                "precio_unitario": 60.0,
+                "cantidad": 5,
+                "subtotal": 300.0
+            }
+        ],
+        "subtotal": 420.0,
+        "cupon": "Ninguno",
+        "descuento": 0.0,
+        "iva": 67.2,
+        "total": 487.2,
+        "depositado": 489.0,
+        "cambio": 1.8,
+        "calificacion": 4,
+        "comentario": ""
+    },
+    {
+        "fecha": "2026-12-08 08:23:59",
+        "cliente": "Olivia",
+        "productos": [
+            {
+                "id": 1,
+                "cafe": "latte",
+                "tipo": "cafe",
+                "tamanio": "Grande",
+                "precio_unitario": 70,
+                "cantidad": 1,
+                "subtotal": 70
+            },
+            {
+                "id": 2,
+                "cafe": "capuchino",
+                "tipo": "cafe",
+                "tamanio": "Mediano",
+                "precio_unitario": 50,
+                "cantidad": 2,
+                "subtotal": 100
+            }
+        ],
+        "subtotal": 170,
+        "cupon": "CAFFE25",
+        "descuento": 42.5,
+        "iva": 20.4,
+        "total": 147.9,
+        "depositado": 300.0,
+        "cambio": 152.1,
+        "calificacion": 5,
+        "comentario": "Muy intuitivo"
+    },
+    {
+        "fecha": "2026-12-08 08:26:39",
+        "cliente": "Andres",
+        "productos": [
+            {
+                "id": 1,
+                "cafe": "latte",
+                "tipo": "cafe",
+                "tamanio": "Chico",
+                "precio_unitario": 55,
+                "cantidad": 2,
+                "subtotal": 110
+            }
+        ],
+        "subtotal": 110,
+        "cupon": "Ninguno",
+        "descuento": 0.0,
+        "iva": 17.6,
+        "total": 127.6,
+        "depositado": 890.0,
+        "cambio": 762.4,
+        "calificacion": 4,
+        "comentario": ""
+    }
+]
