@@ -11,7 +11,7 @@ El cliente prodrá ver el menú, asi como saber si hay existencias o no de algú
 
 El trabajador podrá modificar las existencias de los productos, añadir productos (ya sea cafe, o algun otro producto), estableciendo también precio (o precios) y existencias iniciales, y eliminar productos.
 
-El director podrá ver las estadisticas de venta, ver las calificaciones que los clientes le estan dando al sistema, asi como ver los comentarios de los clientes, contratar o despedir trabajadores, y agregar o eliminar cupones de descuento.
+El director podrá ver las estadisticas de venta (con graficas de barras), ver las calificaciones que los clientes le estan dando al sistema (con una grafica de pastel), asi como ver los comentarios de los clientes, contratar o despedir trabajadores, y agregar o eliminar cupones de descuento.
 
 Cabe mencionar que tanto para los trabajadores como directores, ellos tienen que registrarse con su número clave y contraseña.
 
